@@ -13,14 +13,15 @@ AtoZ is an Amazon clone. You will be able to create an account with a username a
 * Recently viewed items
 * Recommendations
 
-## 4. Add to cart (2 days)
+## 4. Product Page (2 days)
+* product description and price
+* related products
+* reviews
+
+## 5. Add to cart/checkout (2 days)
 * add item to cart
 * view items in cart
 * navigate to checkout page
-
-## 5. Checkout (2 days)
-* Shipping and billing info
-* place order button
 
 ## 6. Your account (2 days)
 * Your orders
