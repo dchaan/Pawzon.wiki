@@ -1,3 +1,3 @@
 Welcome to the AtoZ wiki!
 
-[MVPs](https://github.com/dchaan/AtoZ/wiki/MVP-List)
+[MVP List](https://github.com/dchaan/AtoZ/wiki/MVP-List)
