@@ -4,4 +4,4 @@ Welcome to the AtoZ wiki!
 
 [Schema](https://github.com/dchaan/AtoZ/wiki/Schema)
 
-[https://github.com/dchaan/AtoZ/wiki/Sample-State](Sample State)
+[Sample State](https://github.com/dchaan/AtoZ/wiki/Sample-State)
