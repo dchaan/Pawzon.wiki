@@ -22,14 +22,14 @@
             1: {
                 id: 1,
                 title: 'Laptop Stand',
-                description: 'Aluminum laptop computer stand'
+                description: 'Aluminum laptop computer stand',
                 price: 26.99,
                 inventory: 100
             }
             2: {
                 id: 2,
-                title: 'Men'\s Multivitamin',
-                description: 'Men'\s daily multivitamin'
+                title: 'Mens Multivitamin',
+                description: 'Mens daily multivitamin',
                 price: 14.99,
                 inventory: 100
             }
@@ -43,9 +43,9 @@
             4. {
                 id: 4,
                 title: 'Gatorade',
-                description: 'Lemon Lime flavor Pack of 12'
+                description: 'Lemon Lime flavor Pack of 12',
                 price: 12.00,
-                inventory: 100: 
+                inventory: 100
             }
         },
         categories: {
