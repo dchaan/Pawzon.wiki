@@ -28,8 +28,8 @@
             }
             2: {
                 id: 2,
-                title: 'Men's Multivitamin',
-                description: 'Men''s daily multivitamin'
+                title: 'Men'\s Multivitamin',
+                description: 'Men'\s daily multivitamin'
                 price: 14.99,
                 inventory: 100
             }
@@ -43,7 +43,7 @@
             4. {
                 id: 4,
                 title: 'Gatorade',
-                description: 'Lemon-Lime flavor - Pack of 12'
+                description: 'Lemon Lime flavor Pack of 12'
                 price: 12.00,
                 inventory: 100: 
             }
