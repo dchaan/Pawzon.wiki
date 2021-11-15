@@ -29,7 +29,7 @@
             2: {
                 id: 2,
                 title: 'Men's Multivitamin',
-                description: 'Men's daily multivitamin'
+                description: 'Men''s daily multivitamin'
                 price: 14.99,
                 inventory: 100
             }
@@ -74,7 +74,7 @@
                 rating: 4,
                 reviewerId: 1,
                 productId: 1,
-                dateCreated: Nov 14, 2021
+                dateCreated: 'Nov 14, 2021'
             },
             2: {
                 id: 2,
@@ -83,7 +83,7 @@
                 rating: 1,
                 reviewerId: 1,
                 productId: 3,
-                dateCreated: Nov 13, 2021
+                dateCreated: 'Nov 13, 2021'
             }
         },
         cartItems: { 
