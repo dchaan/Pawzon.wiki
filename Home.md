@@ -5,3 +5,5 @@ Welcome to the AtoZ wiki!
 [Schema](https://github.com/dchaan/AtoZ/wiki/Schema)
 
 [Sample State](https://github.com/dchaan/AtoZ/wiki/Sample-State)
+
+[Backend Routes](https://github.com/dchaan/AtoZ/wiki/Backend-Routes)
