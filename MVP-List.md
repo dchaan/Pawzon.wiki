@@ -11,7 +11,6 @@ AtoZ is an Amazon clone. You will be able to create an account with a username a
 * Search bar for items
 * Drop down navigation menu
 * Recently viewed items
-* Recommendations
 
 ## 4. Product Page (2 days)
 * product description and price
