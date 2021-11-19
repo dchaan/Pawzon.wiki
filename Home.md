@@ -1,4 +1,6 @@
-Welcome to the AtoZ wiki!
+Welcome to the AtoZ wiki! AtoZ is an Amazon clone that will incorporate features of their site, including signing up, logging in, searching items, adding items to cart, and reviewing items.
+
+`AtoZ Link`
 
 [MVP List](https://github.com/dchaan/AtoZ/wiki/MVP-List)
 
