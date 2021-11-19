@@ -2,6 +2,7 @@
 | column name      | data type | details                  |
 |------------------|-----------|--------------------------|
 | `id`             | integer   | null: false, primary_key |
+| `name`           | string    | null: false              |
 | `email`          | string    | null: false              |
 | `password_digest`| string    | null: false              |
 | `session_token`  | string    | null: false              |
