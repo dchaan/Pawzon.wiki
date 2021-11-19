@@ -4,7 +4,7 @@ Welcome to the AtoZ wiki! AtoZ is an Amazon clone that will incorporate features
 
 [MVP List](https://github.com/dchaan/AtoZ/wiki/MVP-List)
 
-[Schema](https://github.com/dchaan/AtoZ/wiki/Schema)
+[Database Schema](https://github.com/dchaan/AtoZ/wiki/Database-Schema)
 
 [Sample State](https://github.com/dchaan/AtoZ/wiki/Sample-State)
 
