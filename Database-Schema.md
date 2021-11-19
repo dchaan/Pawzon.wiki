@@ -15,9 +15,8 @@
 | column name  | data type    | details                  |
 |--------------|--------------|--------------------------|
 | `id`         | integer      | null: false, primary_key |
-| `name`       | string       | null: false              |
+| `product_name`       | string       | null: false              |
 | `description`| text         | null: false              |
-| `SKU`        | varchar(255) | null: false              |
 | `price`      | decimal      | null: false              |
 | `category_id`| integer      | null: false              |
 | `cart_id`    | integer      | foreign_key              |
@@ -26,11 +25,11 @@
 * review_id - specific review of product
 
 ## `category`
-| column name  | data type | details                  |
-|--------------|-----------|--------------------------|
-| `id`         | integer   | null: false, primary_key |
-| `name`       | string    | null: false              |
-| `product_id` | integer   | foreign_key              |
+| column name    | data type | details                  |
+|----------------|-----------|--------------------------|
+| `id`           | integer   | null: false, primary_key |
+| `category_name`| string    | null: false              |
+| `product_id`   | integer   | foreign_key              |
 * each category contains specific products
 
 ## `review`
@@ -41,6 +40,7 @@
 | `comment`   | text      |                          |
 | `user_id`   | integer   | foreign_key              |
 | `product_id`| integer   | foreign_key              |
+| `created_at`| date      |                          |
 * review is attached to specific user
 * review is attached to specific product
 
