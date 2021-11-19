@@ -5,95 +5,69 @@
             1: {
               id: 1,
               email: 'dchaan1@gmail.com',
-              fullName: 'David Chan'
+              name: 'David Chan',
+              cart_id: 1,
+              review_id: [1]
               }
-            2: {
-                id: 2,
-                email: 'jolene.domingo@gmail.com',
-                fullName: 'Jolene Domingo'
-            },
-            3: {
-                id: 3,
-                email: 'thomasqphung415@gmail.com',
-                fullName: 'Thomas Phung'
-                }
         },
         products: {
             1: {
                 id: 1,
-                title: 'Laptop Stand',
-                description: 'Aluminum laptop computer stand',
-                price: 26.99,
-                inventory: 100
+                product_name: 'Dog Bed',
+                description: 'Round fluffy dog bed',
+                price: 49.99,
+                category_id: [1,3],
+                cart_id: [1],
+                review_id: []
             }
             2: {
                 id: 2,
-                title: 'Mens Multivitamin',
-                description: 'Mens daily multivitamin',
-                price: 14.99,
-                inventory: 100
-            }
-            3: {
-                id: 3,
-                title: 'Toothpaste',
-                description: 'Whitening toothpaste'
-                price: 10.78,
-                inventory: 100
-            }
-            4. {
-                id: 4,
-                title: 'Gatorade',
-                description: 'Lemon Lime flavor Pack of 12',
-                price: 12.00,
-                inventory: 100
+                title: 'Cat bed',
+                description: 'Furry cat bed',
+                price: 39.99,
+                category_id: [2,3],
+                cart_id: [2],
+                review_id: [1]
             }
         },
         categories: {
             1: {
                 id: 1,
-                name: 'Electronics',
+                category_name: 'Dogs',
             },
             2: {
                 id: 2,
-                name: 'Health',
+                category_name: 'Cats',
             },
             3: {
                 id: 3,
-                name: 'Personal Care',
-            },
-            4: {
-                id: 4,
-                name: 'Food',
+                category_name: 'Beds',
             }
         },
         reviews: {
             1: {
                 id: 1,
-                title: '9/10 solid product',
-                body: 'Great laptop stand. Works well and helps keep my back straight while working.',
                 rating: 4,
-                reviewerId: 1,
-                productId: 1,
+                comment: 'Amazing bed. Scooby loves it!',
+                user_id: 1,
+                product_id: 1,
                 dateCreated: 'Nov 14, 2021'
             },
-            2: {
-                id: 2,
-                title: 'terrible, never buying again',
-                body: 'The toothpaste tasted gross and left my mouth dry.',
-                rating: 1,
-                reviewerId: 1,
-                productId: 3,
-                dateCreated: 'Nov 13, 2021'
-            }
         },
-        cartItems: { 
+        cart: {
            1: { 
                id: 1,
-               productQuantity: 1,
-               productId: 1,
-               shopperId: 1
+               total: 49.99,
+               user_id: 1,
+               product_id: [1]
             }
-      }
+        },
+        orders: {
+              1: {
+                 id: 1,
+                 user_id: 1
+              }
+        }
     }
     ui: {
       loading: true/false
