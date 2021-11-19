@@ -18,10 +18,19 @@
 | `description`| text         | null: false              |
 | `SKU`        | varchar(255) | null: false              |
 | `price`      | decimal      | null: false              |
+| `category_id`| integer      | null: false              |
 | `cart_id`    | integer      | foreign_key              |
 | `review_id`  | integer      | foreign_key              |
 * cart_id - product is in specific cart
 * review_id - specific review of product
+
+## `category`
+| column name  | data type | details                  |
+|--------------|-----------|--------------------------|
+| `id`         | integer   | null: false, primary_key |
+| `name`       | string    | null: false              |
+| `product_id` | integer   | foreign_key              |
+* each category contains specific products
 
 ## `review`
 | column name | data type | details                  |
