@@ -52,7 +52,7 @@
                 user_id: 1,
                 product_id: 1,
                 dateCreated: 'Nov 14, 2021'
-            },
+            }
         },
         cart: {
            1: { 
