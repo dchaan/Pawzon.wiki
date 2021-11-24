@@ -6,8 +6,6 @@
 | `email`          | string    | null: false              |
 | `password_digest`| string    | null: false              |
 | `session_token`  | string    | null: false              |
-| `cart_id`        | integer   | foreign_key              |
-| `review_id`      | integer   | foreign_key              |
 * add index on email, unique true
 * add index on session_token, unique true
 
@@ -19,8 +17,6 @@
 | `description`| text         | null: false              |
 | `price`      | decimal      | null: false              |
 | `category_id`| integer      | null: false              |
-| `cart_id`    | integer      | foreign_key              |
-| `review_id`  | integer      | foreign_key              |
 * cart_id - product is in specific cart
 * review_id - specific review of product
 
