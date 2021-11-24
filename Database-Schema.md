@@ -32,14 +32,15 @@
 * each product falls under specific category
 
 ## `review`
-| column name | data type | details                  |
-|-------------|-----------|--------------------------|
-| `id`        | integer   | null: false, primary_key |
-| `rating`    | integer   | null: false              |
-| `comment`   | text      |                          |
-| `user_id`   | integer   | foreign_key              |
-| `product_id`| integer   | foreign_key              |
-| `created_at`| date      |                          |
+| column name  | data type | details                  |
+|--------------|-----------|--------------------------|
+| `id`         | integer   | null: false, primary_key |
+| `title `     | string    | null: false              |
+| `body. `     | text      | null: false              |
+| `rating`     | integer   | null: false              |
+| `comment`    | text      |                          |
+| `reviewer_id`| integer   | foreign_key              |
+| `product_id` | integer   | foreign_key              |
 * review is attached to specific user
 * review is attached to specific product
 
