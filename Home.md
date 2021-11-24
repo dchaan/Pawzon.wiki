@@ -2,12 +2,12 @@ Welcome to the AtoZ wiki! AtoZ is an Amazon clone that will incorporate features
 
 `AtoZ Link`
 
-[MVP List](https://github.com/dchaan/AtoZ/wiki/MVP-List)
+* [MVP List](https://github.com/dchaan/AtoZ/wiki/MVP-List)
 
-[Database Schema](https://github.com/dchaan/AtoZ/wiki/Database-Schema)
+* [Database Schema](https://github.com/dchaan/AtoZ/wiki/Database-Schema)
 
-[Sample State](https://github.com/dchaan/AtoZ/wiki/Sample-State)
+* [Sample State](https://github.com/dchaan/AtoZ/wiki/Sample-State)
 
-[Frontend Routes](https://github.com/dchaan/AtoZ/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/dchaan/AtoZ/wiki/Frontend-Routes)
 
-[Backend Routes](https://github.com/dchaan/AtoZ/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/dchaan/AtoZ/wiki/Backend-Routes)
