@@ -17,7 +17,7 @@
 * `GET /api/products/:id` shows specific product
 * `GET /api/products/search` search for products
 
-### category
+### `category`
 * `GET /api/category/id` shows products under specific category
 
 ### `carts`
