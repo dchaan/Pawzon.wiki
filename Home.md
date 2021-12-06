@@ -1,6 +1,6 @@
 Welcome to the Pawzon wiki! Pawzon is an Amazon clone that will incorporate features of their site, including signing up, logging in, searching items, adding items to cart, and reviewing items.
 
-`AtoZ Link`
+[Pawzon](https://pawzon.herokuapp.com/#/)
 
 * [MVP List](https://github.com/dchaan/AtoZ/wiki/MVP-List)
 
