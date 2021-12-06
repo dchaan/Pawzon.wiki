@@ -1,4 +1,4 @@
-Welcome to the AtoZ wiki! AtoZ is an Amazon clone that will incorporate features of their site, including signing up, logging in, searching items, adding items to cart, and reviewing items.
+Welcome to the Pawzon wiki! Pawzon is an Amazon clone that will incorporate features of their site, including signing up, logging in, searching items, adding items to cart, and reviewing items.
 
 `AtoZ Link`
 
